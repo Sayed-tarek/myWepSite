@@ -1,0 +1,3518 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="web.png" type="image/png" />
+
+  <!-- SEO Meta Tags -->
+  <title>ENG Sayed Tarek | مطور Full Stack & متخصص تسويق رقمي</title>
+  <meta name="description"
+    content="ENG Sayed Tarek - مطور Full Stack متخصص في Laravel و React، وميديا باير محترف. خبرة في تطوير المواقع وإدارة الإعلانات الممولة على جميع المنصات." />
+  <meta name="keywords"
+    content="سيد طارق, سيد زيادة, مبرمج مواقع, مسوق الكتروني, ميديا باير, مطور مواقع, Laravel, React, ENG Sayed Tarek, Full Stack Developer, Media Buyer, Digital Marketing" />
+  <meta name="author" content="ENG Sayed Tarek" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ENG Sayed Tarek | Full Stack Developer & Digital Marketing Specialist" />
+  <meta property="og:description"
+    content="مطور Full Stack وميديا باير محترف | Laravel, React, Facebook Ads, Google Ads" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sayedtarek.dev" />
+  <meta property="og:image" content="assets/profile.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ENG Sayed Tarek | Full Stack Developer" />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sayed Tarek",
+    "alternateName": "سيد طارق",
+    "jobTitle": "Full Stack Developer & Digital Marketing Specialist",
+    "url": "https://sayedtarek.dev",
+    "sameAs": [
+      "https://www.facebook.com/SayedTZyada/",
+      "https://github.com/Sayed-tarek",
+      "https://www.instagram.com/sayed_tarekz/"
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <style>
+    :root {
+      /* Refined neutrals (SaaS-style) */
+      --bg-dark: #07090e;
+      --bg-card: #0c1018;
+      --bg-card2: #101620;
+      --text-primary: #eceef2;
+      --text-secondary: #8f98ab;
+      --glass: rgba(10, 14, 22, 0.82);
+      --line: rgba(255, 255, 255, 0.06);
+      /* Warm accent — not the only brand color */
+      --gold: #bfa36a;
+      --gold-light: #d4c08a;
+      --gold-dark: #8f7548;
+      --border: rgba(191, 163, 106, 0.14);
+      /* Semantic platform & section tones (muted) */
+      --tone-dev: #8aa4e8;
+      --tone-dev-bg: rgba(138, 164, 232, 0.08);
+      --tone-mkt: #c98fa3;
+      --tone-mkt-bg: rgba(201, 143, 163, 0.08);
+      --tone-fb: #5b8fd4;
+      --tone-fb-bg: rgba(91, 143, 212, 0.1);
+      --tone-ig-a: #c07a9a;
+      --tone-ig-b: #d4a574;
+      --tone-ig-bg: linear-gradient(135deg, rgba(192, 122, 154, 0.12), rgba(212, 165, 116, 0.08));
+      --tone-wa: #3ccd7a;
+      --tone-wa-bg: rgba(60, 205, 122, 0.1);
+      --tone-yt: #d96666;
+      --tone-yt-bg: rgba(217, 102, 102, 0.1);
+      --tone-google: #6b9bd4;
+      --tone-google-bg: rgba(107, 155, 212, 0.1);
+      --tone-analytics: #7ab89c;
+      --tone-analytics-bg: rgba(122, 184, 156, 0.1);
+      --accent: #6d8fd9;
+    }
+
+    .light-mode {
+      --bg-dark: #f5f6f8;
+      --bg-card: #ffffff;
+      --bg-card2: #f0f2f6;
+      --text-primary: #0f1419;
+      --text-secondary: #5c6570;
+      --border: rgba(15, 20, 25, 0.1);
+      --glass: rgba(255, 255, 255, 0.88);
+      --line: rgba(15, 20, 25, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      overflow-x: hidden;
+      width: 100%;
+      max-width: 100vw;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Tajawal', 'Syne', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-primary);
+      transition: background 0.4s, color 0.4s;
+      position: relative;
+    }
+
+    body.ltr {
+      font-family: 'Syne', 'Tajawal', sans-serif;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg-dark);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    /* Loading Screen */
+    #loading {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #080c12;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 20px;
+      transition: opacity 0.6s, visibility 0.6s;
+    }
+
+    #loading.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .load-logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 3px;
+    }
+
+    .load-bar {
+      width: 200px;
+      height: 2px;
+      background: rgba(201, 168, 76, 0.2);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .load-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      animation: loadFill 1.5s ease forwards;
+    }
+
+    @keyframes loadFill {
+      from {
+        width: 0
+      }
+
+      to {
+        width: 100%
+      }
+    }
+
+    /* Scroll Progress */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      z-index: 9998;
+      background: linear-gradient(90deg, rgba(191, 163, 106, 0.85), rgba(138, 164, 232, 0.75), rgba(109, 143, 217, 0.65));
+      transition: width 0.12s ease-out;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 0 5%;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--glass);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      transition: all 0.3s;
+    }
+
+    nav.scrolled {
+      height: 60px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-logo {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.1rem, 3vw, 1.35rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 0.3s ease;
+    }
+
+    .nav-logo:hover {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.3s;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 50%;
+      right: 50%;
+      height: 1px;
+      background: var(--gold);
+      transition: left 0.3s, right 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-links a:hover::after {
+      left: 0;
+      right: 0;
+    }
+
+    .nav-controls {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .ctrl-btn {
+      background: rgba(201, 168, 76, 0.1);
+      border: 1px solid var(--border);
+      color: var(--gold);
+      border-radius: 8px;
+      padding: 6px 14px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-family: 'Syne', sans-serif;
+      font-weight: 600;
+      transition: all 0.3s;
+      letter-spacing: 0.5px;
+    }
+
+    .ctrl-btn:hover {
+      background: var(--gold);
+      color: #080c12;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .hamburger span {
+      width: 24px;
+      height: 2px;
+      background: var(--gold);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* Mobile Menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: var(--bg-dark);
+      padding: 100px 5% 5%;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 1.5rem;
+      font-weight: 700;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+    }
+
+    /* Sections */
+    section {
+      padding: clamp(72px, 10vw, 120px) 5%;
+    }
+
+    /* Hero */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      padding: 120px 0 80px;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 90% 55% at 50% -10%, rgba(191, 163, 106, 0.07) 0%, transparent 55%),
+        radial-gradient(ellipse 50% 45% at 85% 40%, rgba(109, 143, 217, 0.05) 0%, transparent 55%),
+        radial-gradient(ellipse 40% 50% at 10% 60%, rgba(138, 164, 232, 0.04) 0%, transparent 50%);
+    }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      opacity: 0.035;
+      background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(2rem, 5vw, 4rem);
+    }
+
+    .hero-content {
+      flex: 1;
+      min-width: 0;
+      max-width: 640px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201, 168, 76, 0.1);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 6px 16px;
+      font-size: 0.82rem;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 24px;
+      letter-spacing: 1px;
+      animation: fadeInUp 0.6s ease forwards;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1)
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(1.3)
+      }
+    }
+
+    .hero-name {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 16px;
+      animation: fadeInUp 0.7s ease 0.1s both;
+    }
+
+    .hero-name .name-gradient {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-name .eng-prefix {
+      font-size: 0.45em;
+      font-weight: 700;
+      color: var(--text-secondary);
+      display: block;
+      margin-bottom: 8px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .hero-typing {
+      font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+      color: var(--text-primary);
+      margin-bottom: 24px;
+      min-height: 1.5em;
+      font-weight: 700;
+      font-family: 'Syne', sans-serif;
+      line-height: 1.35;
+      animation: fadeInUp 0.7s ease 0.2s both;
+    }
+
+    .typing-cursor {
+      color: var(--gold);
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: 0
+      }
+    }
+
+    .hero-desc {
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 40px;
+      font-size: 1.05rem;
+      animation: fadeInUp 0.7s ease 0.3s both;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      animation: fadeInUp 0.7s ease 0.4s both;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #080c12;
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 8px 30px rgba(201, 168, 76, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(201, 168, 76, 0.45);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary.btn-wa {
+      border-color: rgba(60, 205, 122, 0.28);
+      color: var(--tone-wa);
+    }
+
+    .btn-secondary.btn-wa:hover {
+      background: var(--tone-wa-bg);
+      border-color: rgba(60, 205, 122, 0.4);
+      color: #5ae699;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: clamp(1.25rem, 4vw, 2.5rem);
+      margin-top: clamp(2rem, 5vw, 3.5rem);
+      flex-wrap: wrap;
+      animation: fadeInUp 0.7s ease 0.5s both;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-num {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 800;
+      color: var(--gold);
+    }
+
+    .stat-label {
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+
+    .hero-visual {
+      flex-shrink: 0;
+      width: min(380px, 36vw);
+      animation: fadeInVisual 0.85s ease 0.2s both;
+    }
+
+    .hero-img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      max-height: min(520px, 70vh);
+      border-radius: clamp(18px, 3vw, 26px);
+      background: var(--bg-card2);
+      overflow: hidden;
+      isolation: isolate;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow:
+        0 32px 64px rgba(0, 0, 0, 0.38),
+        0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+        0 0 56px rgba(191, 163, 106, 0.14),
+        0 0 100px rgba(109, 143, 217, 0.08);
+    }
+
+    .hero-img-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: inset 0 0 0 1px rgba(191, 163, 106, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .hero-img-wrap::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(165deg, rgba(191, 163, 106, 0.08) 0%, transparent 45%, rgba(109, 143, 217, 0.06) 100%);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-img-wrap .hero-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: scale(1.02);
+      transition: transform 0.6s ease;
+    }
+
+    .hero-visual:hover .hero-photo {
+      transform: scale(1.04);
+    }
+
+    .hero-decor {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      z-index: 2;
+    }
+
+    body.ltr .hero-decor {
+      left: auto;
+      right: 16px;
+    }
+
+    .hero-tag {
+      background: rgba(8, 10, 14, 0.55);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.78rem;
+      color: var(--text-primary);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    @keyframes fadeInVisual {
+      from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* Section Title */
+    .section-header {
+      text-align: center;
+      margin-bottom: clamp(2.5rem, 6vw, 4rem);
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      opacity: 0.95;
+    }
+
+    .section-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.65rem, 4vw, 2.65rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .section-title span {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .section-line {
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      margin: 16px auto 0;
+      border-radius: 2px;
+    }
+
+    /* About */
+    #about {
+      background: var(--bg-card);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-img-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 4/5;
+      background: var(--bg-card2);
+      position: relative;
+    }
+
+    .about-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--text-secondary);
+    }
+
+    .about-placeholder i {
+      font-size: 5rem;
+      color: var(--gold);
+      opacity: 0.2;
+    }
+
+    .about-content h3 {
+      font-size: 1.1rem;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .about-content p {
+      color: var(--text-secondary);
+      line-height: 1.9;
+      margin-bottom: 20px;
+      font-size: 1rem;
+    }
+
+    .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .about-tag {
+      background: rgba(201, 168, 76, 0.08);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      border-radius: 8px;
+      padding: 6px 14px;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+
+    .about-info {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .info-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .info-label {
+      color: var(--text-secondary);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .info-val {
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .skill-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      transition: all 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .skill-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(201, 168, 76, 0.3);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    }
+
+    .skill-card:hover::before {
+      opacity: 1;
+    }
+
+    .skill-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .skill-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .skill-pct {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.9rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .skill-bar {
+      height: 4px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .skill-fill {
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold-light));
+      transition: width 1.5s cubic-bezier(0.17, 0.67, 0.21, 0.99);
+      width: 0;
+    }
+
+    .skills-category {
+      margin-bottom: clamp(2.5rem, 6vw, 3.25rem);
+    }
+
+    .cat-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.05rem, 2.5vw, 1.2rem);
+      font-weight: 700;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 12px;
+    }
+
+    .cat-pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .skills-category.skills-cat--dev .cat-title i {
+      color: var(--tone-dev);
+    }
+
+    .skills-category.skills-cat--mkt .cat-title i {
+      color: var(--tone-mkt);
+    }
+
+    .skills-category.skills-cat--dev .cat-pill {
+      border-color: rgba(138, 164, 232, 0.22);
+      background: var(--tone-dev-bg);
+      color: var(--tone-dev);
+    }
+
+    .skills-category.skills-cat--mkt .cat-pill {
+      border-color: rgba(201, 143, 163, 0.22);
+      background: var(--tone-mkt-bg);
+      color: var(--tone-mkt);
+    }
+
+    /* Services */
+    #services {
+      background: var(--bg-card);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+    }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.4s;
+      pointer-events: none;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 28px 56px rgba(0, 0, 0, 0.22);
+    }
+
+    .service-card:hover::after {
+      opacity: 1;
+    }
+
+    .service-card[data-tone="web"] {
+      border-color: rgba(138, 164, 232, 0.18);
+    }
+
+    .service-card[data-tone="web"]::after {
+      background: radial-gradient(120% 80% at 90% 0%, rgba(138, 164, 232, 0.12), transparent 55%);
+    }
+
+    .service-card[data-tone="web"]:hover {
+      border-color: rgba(138, 164, 232, 0.35);
+    }
+
+    .service-card[data-tone="stack"] {
+      border-color: rgba(109, 143, 217, 0.16);
+    }
+
+    .service-card[data-tone="stack"]::after {
+      background: radial-gradient(120% 80% at 10% 0%, rgba(109, 143, 217, 0.1), transparent 55%);
+    }
+
+    .service-card[data-tone="stack"]:hover {
+      border-color: rgba(109, 143, 217, 0.32);
+    }
+
+    .service-card[data-tone="landing"] {
+      border-color: rgba(191, 163, 106, 0.2);
+    }
+
+    .service-card[data-tone="landing"]::after {
+      background: radial-gradient(120% 80% at 50% -10%, rgba(191, 163, 106, 0.1), transparent 50%);
+    }
+
+    .service-card[data-tone="landing"]:hover {
+      border-color: rgba(191, 163, 106, 0.38);
+    }
+
+    .service-card[data-tone="fb"] {
+      border-color: rgba(91, 143, 212, 0.2);
+    }
+
+    .service-card[data-tone="fb"]::after {
+      background: radial-gradient(120% 80% at 95% 10%, rgba(91, 143, 212, 0.12), transparent 55%);
+    }
+
+    .service-card[data-tone="fb"]:hover {
+      border-color: rgba(91, 143, 212, 0.38);
+    }
+
+    .service-card[data-tone="google"] {
+      border-color: rgba(107, 155, 212, 0.18);
+    }
+
+    .service-card[data-tone="google"]::after {
+      background: radial-gradient(120% 80% at 0% 0%, rgba(217, 102, 102, 0.08), transparent 45%), radial-gradient(100% 80% at 100% 20%, rgba(107, 155, 212, 0.1), transparent 50%);
+    }
+
+    .service-card[data-tone="google"]:hover {
+      border-color: rgba(107, 155, 212, 0.35);
+    }
+
+    .service-card[data-tone="analytics"] {
+      border-color: rgba(122, 184, 156, 0.18);
+    }
+
+    .service-card[data-tone="analytics"]::after {
+      background: radial-gradient(120% 80% at 50% 100%, rgba(122, 184, 156, 0.1), transparent 55%);
+    }
+
+    .service-card[data-tone="analytics"]:hover {
+      border-color: rgba(122, 184, 156, 0.35);
+    }
+
+    .service-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      transition: transform 0.35s ease, border-color 0.35s, background 0.35s;
+      border: 1px solid transparent;
+    }
+
+    .service-card[data-tone="web"] .service-icon {
+      background: var(--tone-dev-bg);
+      border-color: rgba(138, 164, 232, 0.2);
+    }
+
+    .service-card[data-tone="web"] .service-icon i {
+      color: var(--tone-dev);
+    }
+
+    .service-card[data-tone="stack"] .service-icon {
+      background: rgba(109, 143, 217, 0.1);
+      border-color: rgba(109, 143, 217, 0.2);
+    }
+
+    .service-card[data-tone="stack"] .service-icon i {
+      color: var(--accent);
+    }
+
+    .service-card[data-tone="landing"] .service-icon {
+      background: rgba(191, 163, 106, 0.1);
+      border-color: var(--border);
+    }
+
+    .service-card[data-tone="landing"] .service-icon i {
+      color: var(--gold);
+    }
+
+    .service-card[data-tone="fb"] .service-icon {
+      background: var(--tone-fb-bg);
+      border-color: rgba(91, 143, 212, 0.22);
+    }
+
+    .service-card[data-tone="fb"] .service-icon i {
+      color: var(--tone-fb);
+    }
+
+    .service-card[data-tone="google"] .service-icon {
+      background: var(--tone-google-bg);
+      border-color: rgba(107, 155, 212, 0.22);
+    }
+
+    .service-card[data-tone="google"] .service-icon i {
+      color: var(--tone-google);
+    }
+
+    .service-card[data-tone="analytics"] .service-icon {
+      background: var(--tone-analytics-bg);
+      border-color: rgba(122, 184, 156, 0.22);
+    }
+
+    .service-card[data-tone="analytics"] .service-icon i {
+      color: var(--tone-analytics);
+    }
+
+    .service-card:hover .service-icon {
+      transform: translateY(-2px) scale(1.03);
+    }
+
+    .service-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .service-desc {
+      color: var(--text-secondary);
+      line-height: 1.75;
+      font-size: 0.92rem;
+    }
+
+    .service-list {
+      list-style: none;
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .service-list li {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .service-list li::before {
+      content: '→';
+      opacity: 0.55;
+    }
+
+    .service-card[data-tone="web"] .service-list li::before {
+      color: var(--tone-dev);
+    }
+
+    .service-card[data-tone="stack"] .service-list li::before {
+      color: var(--accent);
+    }
+
+    .service-card[data-tone="landing"] .service-list li::before {
+      color: var(--gold);
+    }
+
+    .service-card[data-tone="fb"] .service-list li::before {
+      color: var(--tone-fb);
+    }
+
+    .service-card[data-tone="google"] .service-list li::before {
+      color: var(--tone-yt);
+    }
+
+    .service-card[data-tone="analytics"] .service-list li::before {
+      color: var(--tone-analytics);
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: all 0.4s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(201, 168, 76, 0.3);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+    }
+
+    .project-img {
+      height: 200px;
+      background: var(--bg-card2);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .project-img-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.35s ease;
+    }
+
+    .project-card[data-visual="commerce"] .project-img-overlay {
+      background: linear-gradient(145deg, rgba(138, 164, 232, 0.22), rgba(109, 143, 217, 0.08));
+    }
+
+    .project-card[data-visual="commerce"] .project-img-overlay i {
+      color: var(--tone-dev);
+    }
+
+    .project-card[data-visual="mkt-fb"] .project-img-overlay {
+      background: linear-gradient(145deg, rgba(91, 143, 212, 0.2), rgba(201, 143, 163, 0.08));
+    }
+
+    .project-card[data-visual="mkt-fb"] .project-img-overlay i {
+      color: var(--tone-fb);
+    }
+
+    .project-card[data-visual="health"] .project-img-overlay {
+      background: linear-gradient(145deg, rgba(122, 184, 156, 0.18), rgba(138, 164, 232, 0.06));
+    }
+
+    .project-card[data-visual="health"] .project-img-overlay i {
+      color: var(--tone-analytics);
+    }
+
+    .project-card[data-visual="tiktok"] .project-img-overlay {
+      background: linear-gradient(145deg, rgba(106, 122, 140, 0.25), rgba(201, 143, 163, 0.06));
+    }
+
+    .project-card[data-visual="tiktok"] .project-img-overlay i {
+      color: #a8b4c4;
+    }
+
+    .project-card[data-visual="edu"] .project-img-overlay {
+      background: linear-gradient(145deg, rgba(191, 163, 106, 0.16), rgba(138, 164, 232, 0.08));
+    }
+
+    .project-card[data-visual="edu"] .project-img-overlay i {
+      color: var(--gold);
+    }
+
+    .project-card[data-visual="landing"] .project-img-overlay {
+      background: linear-gradient(145deg, rgba(191, 163, 106, 0.14), rgba(109, 143, 217, 0.07));
+    }
+
+    .project-card[data-visual="landing"] .project-img-overlay i {
+      color: var(--accent);
+    }
+
+    .project-img-overlay i {
+      font-size: 3rem;
+      opacity: 0.42;
+    }
+
+    .project-type-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: rgba(8, 10, 14, 0.55);
+      color: var(--text-primary);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+    }
+
+    .project-card[data-visual="commerce"] .project-type-badge {
+      border-color: rgba(138, 164, 232, 0.35);
+      color: var(--tone-dev);
+    }
+
+    .project-card[data-visual="mkt-fb"] .project-type-badge {
+      border-color: rgba(91, 143, 212, 0.35);
+      color: var(--tone-fb);
+    }
+
+    .project-card[data-visual="health"] .project-type-badge {
+      border-color: rgba(122, 184, 156, 0.35);
+      color: var(--tone-analytics);
+    }
+
+    .project-card[data-visual="tiktok"] .project-type-badge {
+      border-color: rgba(168, 180, 196, 0.4);
+      color: #c5ced9;
+    }
+
+    .project-card[data-visual="edu"] .project-type-badge {
+      border-color: rgba(191, 163, 106, 0.4);
+      color: var(--gold-light);
+    }
+
+    .project-card[data-visual="landing"] .project-type-badge {
+      border-color: rgba(109, 143, 217, 0.35);
+      color: var(--accent);
+    }
+
+    body.ltr .project-type-badge {
+      right: auto;
+      left: 12px;
+    }
+
+    .project-info {
+      padding: 24px;
+    }
+
+    .project-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .project-desc {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .project-tag {
+      background: rgba(201, 168, 76, 0.08);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      border-radius: 6px;
+      padding: 3px 10px;
+      font-size: 0.75rem;
+    }
+
+    .project-links {
+      display: flex;
+      gap: 12px;
+    }
+
+    .project-link {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.3s;
+    }
+
+    .project-link:hover {
+      color: var(--gold);
+    }
+
+    /* Testimonials — Swiper */
+    #testimonials {
+      background: var(--bg-card);
+      overflow: hidden;
+      width: 100%;
+      max-width: 100vw;
+    }
+
+    .testimonials-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      position: relative;
+      padding: 0 40px;
+      overflow: hidden;
+    }
+
+    .testimonials-swiper {
+      overflow: visible;
+      padding-bottom: 60px;
+    }
+
+    .testimonials-swiper .swiper-slide {
+      height: auto;
+    }
+
+    .testimonial-slide-inner {
+      height: 100%;
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 24px;
+      padding: clamp(1.75rem, 5vw, 2.5rem);
+      position: relative;
+      transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .swiper-slide-active .testimonial-slide-inner {
+      border-color: rgba(191, 163, 106, 0.3);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4), inset 0 0 0 1px rgba(191, 163, 106, 0.1);
+      transform: translateY(-6px);
+      background: rgba(16, 22, 32, 0.85);
+    }
+
+    .testimonial-quote {
+      font-size: 2.75rem;
+      color: var(--gold);
+      opacity: 0.12;
+      position: absolute;
+      top: 14px;
+      right: 20px;
+      line-height: 1;
+      font-family: Georgia, serif;
+    }
+
+    body.ltr .testimonial-quote {
+      right: auto;
+      left: 20px;
+    }
+
+    .testimonial-text {
+      color: var(--text-secondary);
+      line-height: 1.82;
+      font-size: clamp(0.9rem, 2.4vw, 0.98rem);
+      margin: 28px 0 22px;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-top: 4px;
+      border-top: 1px solid var(--line);
+      margin-top: 4px;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-weight: 700;
+      font-size: 0.94rem;
+      letter-spacing: -0.01em;
+    }
+
+    .author-role {
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    .testimonial-stars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 4px;
+    }
+
+    .testimonial-stars i {
+      color: rgba(191, 163, 106, 0.85);
+      font-size: 0.82rem;
+    }
+
+    .testimonials-swiper .swiper-pagination {
+      bottom: 0 !important;
+    }
+
+    .testimonials-swiper .swiper-pagination-bullet {
+      width: 8px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      opacity: 1;
+      transition: transform 0.3s ease, background 0.3s ease, width 0.3s ease;
+      border-radius: 99px;
+    }
+
+    .testimonials-swiper .swiper-pagination-bullet-active {
+      background: linear-gradient(90deg, var(--gold), var(--accent));
+      width: 28px;
+    }
+
+    .testimonials-wrap .swiper-button-next,
+    .testimonials-wrap .swiper-button-prev {
+      width: 44px;
+      height: 44px;
+      background: var(--glass);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      color: var(--gold);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      margin-top: -30px;
+    }
+
+    .testimonials-wrap .swiper-button-next:hover,
+    .testimonials-wrap .swiper-button-prev:hover {
+      background: var(--gold);
+      color: #fff;
+      border-color: var(--gold);
+      transform: scale(1.05);
+    }
+
+    .testimonials-wrap .swiper-button-next::after,
+    .testimonials-wrap .swiper-button-prev::after {
+      font-size: 1.1rem;
+      font-weight: 800;
+    }
+
+    .testimonials-wrap .swiper-button-prev {
+      left: 0px;
+    }
+
+    .testimonials-wrap .swiper-button-next {
+      right: 0px;
+    }
+
+    @media (max-width: 768px) {
+
+      .testimonials-wrap .swiper-button-next,
+      .testimonials-wrap .swiper-button-prev {
+        display: none;
+      }
+
+      .testimonials-wrap {
+        padding: 0;
+      }
+    }
+
+    /* FAQ */
+    .faq-shell {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .faq-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+    }
+
+    .faq-tab {
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: color 0.3s ease, border-color 0.3s ease, background 0.3s ease, transform 0.2s ease;
+    }
+
+    .faq-tab:hover {
+      color: var(--text-primary);
+      border-color: rgba(255, 255, 255, 0.12);
+      transform: translateY(-1px);
+    }
+
+    .faq-tab.active {
+      color: var(--text-primary);
+      border-color: rgba(191, 163, 106, 0.35);
+      background: rgba(191, 163, 106, 0.1);
+    }
+
+    .faq-tab[data-cat="programming"].active {
+      border-color: rgba(138, 164, 232, 0.35);
+      background: var(--tone-dev-bg);
+      color: var(--tone-dev);
+    }
+
+    .faq-tab[data-cat="marketing"].active {
+      border-color: rgba(201, 143, 163, 0.35);
+      background: var(--tone-mkt-bg);
+      color: var(--tone-mkt);
+    }
+
+    .faq-tab[data-cat="freelancing"].active {
+      border-color: rgba(109, 143, 217, 0.35);
+      background: rgba(109, 143, 217, 0.1);
+      color: var(--accent);
+    }
+
+    .faq-tab[data-cat="webdev"].active {
+      border-color: rgba(138, 164, 232, 0.4);
+      background: rgba(138, 164, 232, 0.1);
+      color: var(--tone-dev);
+    }
+
+    .faq-tab[data-cat="ads"].active {
+      border-color: rgba(91, 143, 212, 0.4);
+      background: var(--tone-fb-bg);
+      color: var(--tone-fb);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: border-color 0.3s ease, opacity 0.3s ease;
+    }
+
+    .faq-item.faq-hidden {
+      display: none;
+    }
+
+    .faq-item.open {
+      border-color: rgba(191, 163, 106, 0.28);
+    }
+
+    .faq-q {
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: clamp(0.88rem, 2.2vw, 0.96rem);
+      gap: 16px;
+      line-height: 1.45;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .faq-icon-wrap {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      transition: transform 0.35s cubic-bezier(0.34, 1.2, 0.64, 1), background 0.3s;
+    }
+
+    .faq-item.open .faq-icon-wrap {
+      transform: rotate(45deg);
+      background: rgba(191, 163, 106, 0.12);
+      border-color: rgba(191, 163, 106, 0.25);
+    }
+
+    .faq-icon {
+      color: var(--gold);
+      font-size: 0.85rem;
+      transition: color 0.3s;
+    }
+
+    .faq-a {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.45s cubic-bezier(0.33, 1, 0.68, 1);
+    }
+
+    .faq-item.open .faq-a {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-a-inner {
+      overflow: hidden;
+      min-height: 0;
+      padding: 0 22px 0;
+      color: var(--text-secondary);
+      line-height: 1.82;
+      font-size: 0.9rem;
+      opacity: 0;
+      transition: padding 0.45s cubic-bezier(0.33, 1, 0.68, 1), opacity 0.3s ease;
+    }
+
+    .faq-item.open .faq-a-inner {
+      padding: 0 22px 18px;
+      opacity: 1;
+    }
+
+    /* Contact */
+    #contact {
+      background: var(--bg-card);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+      color: var(--text-primary);
+      background: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      transition: all 0.3s;
+    }
+
+    .contact-item:hover {
+      border-color: rgba(201, 168, 76, 0.4);
+      transform: translateX(-4px);
+    }
+
+    body.ltr .contact-item:hover {
+      transform: translateX(4px);
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(201, 168, 76, 0.1);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    .contact-icon.wa {
+      background: rgba(37, 211, 102, 0.1);
+      border-color: rgba(37, 211, 102, 0.2);
+    }
+
+    .contact-icon.wa i {
+      color: var(--tone-wa);
+    }
+
+    .contact-icon.ph i {
+      color: var(--gold);
+    }
+
+    .contact-icon.fb i {
+      color: var(--tone-fb);
+    }
+
+    .contact-icon.gh i {
+      color: var(--text-primary);
+    }
+
+    .contact-icon.ig i {
+      color: var(--tone-ig-a);
+    }
+
+    .contact-text {
+      flex: 1;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    .contact-val {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* Form */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .form-group label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      background: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 16px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.93rem;
+      transition: border-color 0.3s;
+      resize: vertical;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--gold);
+    }
+
+    .form-group textarea {
+      min-height: 120px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--bg-dark);
+      border-top: 1px solid var(--border);
+      padding: 60px 5% 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-brand {
+      max-width: 300px;
+    }
+
+    .footer-logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+
+    .footer-desc {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      line-height: 1.7;
+    }
+
+    .footer-col h4 {
+      font-weight: 700;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-copy {
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease, color 0.25s ease;
+      font-size: 0.88rem;
+    }
+
+    .social-link:hover {
+      transform: translateY(-3px);
+    }
+
+    .social-link.social-fb:hover {
+      background: var(--tone-fb-bg);
+      border-color: rgba(91, 143, 212, 0.35);
+      color: var(--tone-fb);
+    }
+
+    .social-link.social-ig:hover {
+      background: rgba(192, 122, 154, 0.1);
+      border-color: rgba(192, 122, 154, 0.28);
+      color: var(--tone-ig-a);
+    }
+
+    .social-link.social-gh:hover {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.12);
+      color: var(--text-primary);
+    }
+
+    .social-link.social-wa:hover {
+      background: var(--tone-wa-bg);
+      border-color: rgba(60, 205, 122, 0.35);
+      color: var(--tone-wa);
+    }
+
+    .social-link.social-li:hover {
+      background: rgba(109, 143, 217, 0.12);
+      border-color: rgba(109, 143, 217, 0.3);
+      color: var(--accent);
+    }
+
+    /* Floating Buttons */
+    #scroll-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 800;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #080c12;
+      font-size: 1rem;
+      box-shadow: 0 8px 24px rgba(201, 168, 76, 0.35);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.3s;
+    }
+
+    #scroll-top.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    #scroll-top:hover {
+      transform: translateY(-3px) scale(1.05);
+    }
+
+    .float-wa {
+      position: fixed;
+      bottom: 80px;
+      right: 24px;
+      z-index: 800;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #2aab5f, var(--tone-wa));
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.3rem;
+      box-shadow: 0 10px 28px rgba(60, 205, 122, 0.28);
+      text-decoration: none;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .float-wa:hover {
+      transform: scale(1.1);
+    }
+
+    body.ltr #scroll-top,
+    body.ltr .float-wa {
+      right: auto;
+      left: 24px;
+    }
+
+    body.ltr .float-wa {
+      left: 24px;
+    }
+
+    /* Counters */
+    .counter-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 60px;
+    }
+
+    .counter-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+    }
+
+    .counter-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .counter-label {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s, transform 0.7s;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .nav-logo {
+        font-size: 15px;
+        letter-spacing: 0.5px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+        padding: 10px;
+        margin: -6px;
+      }
+
+      .ctrl-btn {
+        min-height: 37px;
+        padding: 7px 10px;
+      }
+
+      #hero {
+        padding: 100px 0 64px;
+        min-height: auto;
+      }
+
+      .hero-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: clamp(1.75rem, 5vw, 2.75rem);
+      }
+
+      .hero-content {
+        max-width: 560px;
+      }
+
+      .hero-badge,
+      .hero-btns,
+      .hero-stats {
+        justify-content: center;
+      }
+
+      .hero-badge {
+        margin-inline: auto;
+      }
+
+      .hero-btns {
+        width: 100%;
+      }
+
+      .hero-visual {
+        order: -1;
+        width: min(300px, 82vw);
+        max-width: 340px;
+      }
+
+      .hero-img-wrap {
+        max-height: min(420px, 52vh);
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .about-img-wrap {
+        display: none;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .counter-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: clamp(56px, 12vw, 72px) 5%;
+      }
+
+      .projects-grid,
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .counter-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .counter-card {
+        padding: 16px 10px;
+      }
+
+      .counter-num {
+        font-size: 1.8rem;
+      }
+
+      .counter-label {
+        font-size: 0.75rem;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stats {
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .hero-name {
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+      }
+
+      .hero-desc {
+        font-size: 0.95rem;
+        margin-bottom: 28px;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        min-height: 48px;
+        padding: 14px 22px;
+        border-radius: 14px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .faq-tabs {
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 6px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+
+      .faq-tabs::-webkit-scrollbar {
+        display: none;
+      }
+
+      .faq-tab {
+        flex-shrink: 0;
+      }
+
+      .testimonials-wrap {
+        padding-left: 4%;
+        padding-right: 4%;
+      }
+    }
+
+    /* Light mode overrides */
+    .light-mode #hero {
+      background: linear-gradient(165deg, #f6f7fa 0%, #eef1f8 50%, #f8f6f2 100%);
+    }
+
+    .light-mode .service-card {
+      background: #fafbfc;
+    }
+
+    .light-mode .counter-card {
+      background: #fafbfc;
+    }
+
+    .light-mode .testimonial-slide-inner {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(15, 20, 25, 0.08);
+    }
+
+    .light-mode .swiper-slide-active .testimonial-slide-inner {
+      box-shadow: 0 20px 40px rgba(15, 20, 25, 0.12);
+      border-color: rgba(191, 163, 106, 0.4);
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .light-mode footer {
+      background: #eceae4;
+    }
+
+    .light-mode .contact-item {
+      background: #faf8f4;
+    }
+
+    .light-mode .form-group input,
+    .light-mode .form-group textarea {
+      background: #faf8f4;
+    }
+
+    .light-mode .project-img {
+      background: #eceae4;
+    }
+
+    .light-mode .faq-item {
+      background: #faf8f4;
+    }
+
+    .light-mode .faq-tab {
+      background: rgba(15, 20, 25, 0.04);
+      border-color: var(--border);
+    }
+
+    .light-mode .testimonials-swiper .swiper-pagination-bullet {
+      background: rgba(15, 20, 25, 0.12);
+    }
+  </style>
+</head>
+
+<body id="body">
+
+  <!-- Loading Screen -->
+  <div id="loading">
+    <div class="load-logo" style="font-size: clamp(1.4rem, 4vw, 2rem); letter-spacing: 2px;">ENG Sayed Tarek</div>
+    <div class="load-bar">
+      <div class="load-fill"></div>
+    </div>
+    <div style="color:#8a9ab5;font-size:0.82rem;letter-spacing:2px;margin-top:8px" id="load-text">جاري التحميل...</div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">ENG Sayed Tarek</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about" data-ar="عني" data-en="About">عني</a></li>
+      <li><a href="#skills" data-ar="المهارات" data-en="Skills">المهارات</a></li>
+      <li><a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+      <li><a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a></li>
+      <li><a href="#testimonials" data-ar="آراء العملاء" data-en="Testimonials">آراء العملاء</a></li>
+      <li><a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="ctrl-btn" id="lang-btn" onclick="toggleLang()">EN</button>
+      <button class="ctrl-btn" id="theme-btn" onclick="toggleTheme()">☀</button>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" onclick="toggleMenu()" data-ar="عني" data-en="About">عني</a>
+    <a href="#skills" onclick="toggleMenu()" data-ar="المهارات" data-en="Skills">المهارات</a>
+    <a href="#services" onclick="toggleMenu()" data-ar="الخدمات" data-en="Services">الخدمات</a>
+    <a href="#projects" onclick="toggleMenu()" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+    <a href="#testimonials" onclick="toggleMenu()" data-ar="آراء العملاء" data-en="Testimonials">آراء العملاء</a>
+    <a href="#contact" onclick="toggleMenu()" data-ar="تواصل" data-en="Contact">تواصل</a>
+  </div>
+
+  <!-- ========= HERO ========= -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge" id="hero-badge">متاح للعمل الحر والتوظيف</div>
+        <h1 class="hero-typing"><span id="typed-text"></span><span class="typing-cursor">|</span></h1>
+        <p class="hero-desc" id="hero-desc">مطور Full Stack محترف وميديا باير خبير — أجمع بين قوة البرمجة وذكاء التسويق
+          الرقمي لبناء حلول متكاملة تحقق نتائج حقيقية وملموسة.</p>
+        <div class="hero-btns">
+          <a href="CV_Sayed Tarek_Zyada_Media Buyer.pdf" download class="btn-primary" id="cv-btn"><i
+              class="fas fa-download"></i> <span>تحميل السيرة الذاتية</span></a>
+          <a href="#contact" class="btn-secondary"><i class="fas fa-paper-plane"></i> <span id="hero-contact-btn">تواصل
+              معي</span></a>
+          <a href="https://wa.me/201023838099" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-wa"
+            aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num counter" data-target="30">0</div>
+            <div class="stat-label" id="stat1">+ مشروع منجز</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num counter" data-target="20">0</div>
+            <div class="stat-label" id="stat2">+ عميل راضٍ</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num counter" data-target="3">0</div>
+            <div class="stat-label" id="stat3">+ سنوات خبرة</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num counter" data-target="100">0</div>
+            <div class="stat-label" id="stat4">% معدل رضا</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-img-wrap">
+          <img class="hero-photo" src="WhatsApp Image 2026-04-01 at 11.23.22 AM.jpeg"
+            alt="ENG Sayed Tarek — مطور Full Stack وميديا باير" width="760" height="950" loading="eager"
+            fetchpriority="high" />
+          <div class="hero-decor">
+            <div class="hero-tag" id="hero-tag">⚡ Full Stack + Marketing</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= ABOUT ========= -->
+  <section id="about">
+    <div class="section-header reveal">
+      <div class="section-tag" id="about-tag">من أنا</div>
+      <h2 class="section-title"><span id="about-title">ENG Sayed Tarek</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-placeholder">
+          <img src="WhatsApp Image 2026-05-15 at 3.02.39 PM.jpeg" alt="">
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <h3 id="about-subtitle">مطور Full Stack & متخصص تسويق رقمي</h3>
+        <p id="about-p1">أنا ENG Sayed Tarek — مطور Full Stack ومسوّق رقمي محترف من مصر. أجمع بين عالمين متكاملين: قوة
+          البرمجة وذكاء التسويق. أبني مواقع وتطبيقات ويب عالية الجودة بتقنيات Laravel و React، وفي نفس الوقت أدير حملات
+          إعلانية ممولة احترافية على جميع المنصات.</p>
+        <p id="about-p2">تدربت في مدرسة باسم (باسم مجدي) وQOTP Marketing (محمد قطب) في التسويق الرقمي، ولدي خبرة فعلية
+          في العمل الحر مع عملاء من مصر والسعودية وقطر.</p>
+        <div class="about-info">
+          <div class="info-item">
+            <div class="info-label" id="info-loc-l">الموقع</div>
+            <div class="info-val" id="info-loc-v">المنصورة، مصر</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label" id="info-avail-l">التوافر</div>
+            <div class="info-val" style="color:var(--gold)" id="info-avail-v">متاح الآن ✓</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label" id="info-exp-l">الخبرة</div>
+            <div class="info-val" id="info-exp-v">+3 سنوات</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label" id="info-lang-l">اللغات</div>
+            <div class="info-val" id="info-lang-v">العربية، الإنجليزية</div>
+          </div>
+        </div>
+        <div class="about-tags" id="about-tags">
+          <span class="about-tag">Laravel</span>
+          <span class="about-tag">React</span>
+          <span class="about-tag">PHP</span>
+          <span class="about-tag">MySQL</span>
+          <span class="about-tag">Facebook Ads</span>
+          <span class="about-tag">Google Ads</span>
+          <span class="about-tag">TikTok Ads</span>
+          <span class="about-tag">REST APIs</span>
+        </div>
+        <div style="margin-top:28px">
+          <a href="CV_Sayed Tarek_Zyada_Media Buyer.pdf" download class="btn-primary" style="width:fit-content"><i
+              class="fas fa-download"></i> <span id="about-cv">تحميل السيرة الذاتية</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= SKILLS ========= -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <div class="section-tag" id="skills-tag">قدراتي التقنية</div>
+      <h2 class="section-title" id="skills-title">المهارات & <span>التقنيات</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-category reveal skills-cat--dev">
+      <div class="cat-title"><i class="fas fa-code"></i> <span id="dev-skills-title">مهارات التطوير</span> <span
+          class="cat-pill">Development</span></div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">Laravel / PHP</span><span class="skill-pct">88%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="88"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">React / JavaScript</span><span class="skill-pct">82%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="82"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">HTML5 / CSS3</span><span class="skill-pct">92%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="92"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">Tailwind CSS</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">Bootstrap CSS</span><span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">MySQL / Database</span><span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">REST APIs</span><span class="skill-pct">83%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="83"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-category reveal skills-cat--mkt">
+      <div class="cat-title"><i class="fas fa-bullhorn"></i> <span id="mkt-skills-title">مهارات التسويق</span> <span
+          class="cat-pill">Marketing</span></div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">Facebook & Instagram Ads</span><span
+              class="skill-pct">90%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="90"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">Google Ads</span><span class="skill-pct">75%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="75"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">TikTok Ads</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">Campaign Optimization</span><span
+              class="skill-pct">88%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="88"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">Performance Analysis</span><span
+              class="skill-pct">85%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-name">Audience Targeting</span><span class="skill-pct">87%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="87"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="counter-grid reveal">
+      <div class="counter-card">
+        <div class="counter-num counter" data-target="30">0</div>
+        <div class="counter-label" id="cnt1">مشروع منجز</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-num counter" data-target="20">0</div>
+        <div class="counter-label" id="cnt2">عميل راضٍ</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-num counter" data-target="500">0</div>
+        <div class="counter-label" id="cnt3">ألف ريال إنفاق إعلاني مُدار</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-num counter" data-target="6">0</div>
+        <div class="counter-label" id="cnt4">تقنيات أتقنها</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= SERVICES ========= -->
+  <section id="services">
+    <div class="section-header reveal">
+      <div class="section-tag" id="services-tag">ماذا أقدم</div>
+      <h2 class="section-title" id="services-title">الخدمات <span>الاحترافية</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal" data-tone="web">
+        <h3 class="service-title" id="svc1-t">تطوير المواقع الإلكترونية</h3>
+        <p class="service-desc" id="svc1-d">بناء مواقع احترافية وسريعة وآمنة بأحدث التقنيات، مع تصميم عصري ومتجاوب مع
+          جميع الأجهزة.</p>
+        <ul class="service-list">
+          <li>Laravel Backend</li>
+          <li>React Frontend</li>
+          <li>MySQL Database</li>
+        </ul>
+      </div>
+      <div class="service-card reveal" data-tone="stack">
+        <h3 class="service-title" id="svc2-t">حلول Full Stack متكاملة</h3>
+        <p class="service-desc" id="svc2-d">تطوير تطبيقات ويب كاملة من الفكرة حتى الإطلاق، بما في ذلك APIs والواجهات
+          والقواعد البيانات.</p>
+        <ul class="service-list">
+          <li>REST API Development</li>
+          <li>Admin Dashboards</li>
+          <li>E-commerce Systems</li>
+        </ul>
+      </div>
+      <div class="service-card reveal" data-tone="landing">
+        <h3 class="service-title" id="svc3-t">تصميم Landing Pages</h3>
+        <p class="service-desc" id="svc3-d">صفحات هبوط عالية التحويل مصممة لتحقيق أهدافك التسويقية وتحويل الزوار إلى
+          عملاء.</p>
+        <ul class="service-list">
+          <li>High Conversion Design</li>
+          <li>A/B Testing Ready</li>
+          <li>Fast Load Speed</li>
+        </ul>
+      </div>
+      <div class="service-card reveal" data-tone="fb">
+        <h3 class="service-title" id="svc4-t">إدارة الإعلانات الممولة</h3>
+        <p class="service-desc" id="svc4-d">إدارة احترافية لحملات فيسبوك وإنستقرام وتيك توك وسناب شات بهدف تحقيق أفضل
+          عائد استثماري.</p>
+        <ul class="service-list">
+          <li>Facebook & Instagram Ads</li>
+          <li>TikTok & Snapchat Ads</li>
+          <li>ROAS Optimization</li>
+        </ul>
+      </div>
+      <div class="service-card reveal" data-tone="google">
+        <h3 class="service-title" id="svc5-t">Google & YouTube Ads</h3>
+        <p class="service-desc" id="svc5-d">حملات إعلانية على جوجل ويوتيوب لاستهداف العملاء في لحظة البحث وتحقيق نتائج
+          فورية.</p>
+        <ul class="service-list">
+          <li>Search Campaigns</li>
+          <li>Display & Video Ads</li>
+          <li>Keyword Strategy</li>
+        </ul>
+      </div>
+      <div class="service-card reveal" data-tone="analytics">
+        <h3 class="service-title" id="svc6-t">تحليل وتحسين الأداء</h3>
+        <p class="service-desc" id="svc6-d">تحليل بيانات الحملات والمواقع، تقارير مفصلة، وتحسين مستمر لتحقيق أفضل
+          النتائج.</p>
+        <ul class="service-list">
+          <li>Campaign Analytics</li>
+          <li>CTR, CPC, ROAS Analysis</li>
+          <li>Growth Strategy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= PROJECTS ========= -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <div class="section-tag" id="projects-tag">أعمالي</div>
+      <h2 class="section-title" id="projects-title">مشاريع <span>مختارة</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal" data-visual="commerce">
+        <span class="project-type-badge">E-Commerce</span>
+      </div>
+      <div class="project-info">
+        <h3 class="project-title" id="proj1-t">منصة تجارة إلكترونية متكاملة</h3>
+        <p class="project-desc" id="proj1-d">متجر إلكتروني كامل ببوابات دفع، لوحة تحكم، وإدارة مخزون احترافية.</p>
+        <div class="project-tags"><span class="project-tag">Laravel</span><span class="project-tag">React</span><span
+            class="project-tag">MySQL</span><span class="project-tag">REST API</span></div>
+        <div class="project-links">
+          <a href="#" class="project-link"><i class="fas fa-eye"></i> <span id="proj-view">معاينة</span></a>
+          <a href="https://github.com/Sayed-tarek" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card reveal" data-visual="mkt-fb">
+      <span class="project-type-badge">Marketing</span>
+    </div>
+    <div class="project-info">
+      <h3 class="project-title" id="proj2-t">حملة إعلانية - قطاع العقارات</h3>
+      <p class="project-desc" id="proj2-d">حملة Facebook Ads لشركة عقارية في الرياض — ROAS 4.2x وتخفيض تكلفة الاكتساب
+        بنسبة 38%.</p>
+      <div class="project-tags"><span class="project-tag">Facebook Ads</span><span
+          class="project-tag">Instagram</span><span class="project-tag">Lookalike</span></div>
+      <div class="project-links">
+        <a href="#contact" class="project-link"><i class="fas fa-chart-bar"></i> <span
+            id="proj-results">النتائج</span></a>
+      </div>
+    </div>
+    </div>
+    <div class="project-card reveal" data-visual="health">
+      <span class="project-type-badge">Web App</span>
+    </div>
+    <div class="project-info">
+      <h3 class="project-title" id="proj3-t">نظام إدارة عيادات طبية</h3>
+      <p class="project-desc" id="proj3-d">نظام متكامل لإدارة المواعيد والمرضى والأطباء مع لوحة تحكم شاملة وتقارير.</p>
+      <div class="project-tags"><span class="project-tag">Laravel</span><span class="project-tag">PHP</span><span
+          class="project-tag">MySQL</span><span class="project-tag">Bootstrap</span></div>
+      <div class="project-links">
+        <a href="#" class="project-link"><i class="fas fa-eye"></i> <span id="proj-view2">معاينة</span></a>
+        <a href="https://github.com/Sayed-tarek" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+    </div>
+    <div class="project-card reveal" data-visual="tiktok">
+      <span class="project-type-badge">Marketing</span>
+    </div>
+    <div class="project-info">
+      <h3 class="project-title" id="proj4-t">حملة TikTok Ads - تجارة إلكترونية</h3>
+      <p class="project-desc" id="proj4-d">حملة TikTok & Snapchat لمتجر إلكتروني — وصل لـ 200K+ مشاهدة وتحقيق 5x عائد
+        استثماري.</p>
+      <div class="project-tags"><span class="project-tag">TikTok Ads</span><span
+          class="project-tag">Snapchat</span><span class="project-tag">A/B Testing</span></div>
+      <div class="project-links">
+        <a href="#contact" class="project-link"><i class="fas fa-chart-bar"></i> <span
+            id="proj-results2">النتائج</span></a>
+      </div>
+    </div>
+    </div>
+    <div class="project-card reveal" data-visual="edu">
+      <span class="project-type-badge">Web App</span>
+    </div>
+    <div class="project-info">
+      <h3 class="project-title" id="proj5-t">منصة تعليمية أونلاين</h3>
+      <p class="project-desc" id="proj5-d">منصة تعليمية كاملة بنظام دورات وامتحانات وشهادات إتمام وبوابة دفع.</p>
+      <div class="project-tags"><span class="project-tag">Laravel</span><span class="project-tag">React</span><span
+          class="project-tag">REST API</span></div>
+      <div class="project-links">
+        <a href="#" class="project-link"><i class="fas fa-eye"></i> <span>معاينة</span></a>
+        <a href="https://github.com/Sayed-tarek" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+    </div>
+    <div class="project-card reveal" data-visual="landing">
+      <span class="project-type-badge">Landing Page</span>
+    </div>
+    <div class="project-info">
+      <h3 class="project-title" id="proj6-t">صفحات هبوط عالية التحويل</h3>
+      <p class="project-desc" id="proj6-d">تصميم وبرمجة عشرات صفحات الهبوط لحملات إعلانية متنوعة بمعدلات تحويل عالية.
+      </p>
+      <div class="project-tags"><span class="project-tag">HTML/CSS/JS</span><span
+          class="project-tag">Tailwind</span><span class="project-tag">CRO</span></div>
+      <div class="project-links">
+        <a href="#contact" class="project-link"><i class="fas fa-paper-plane"></i> <span>طلب عرض</span></a>
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ========= TESTIMONIALS ========= -->
+  <section id="testimonials">
+    <div class="section-header reveal">
+      <div class="section-tag" id="test-tag">ماذا قالوا</div>
+      <h2 class="section-title" id="test-title">آراء <span>العملاء</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="testimonials-wrap reveal">
+      <div class="swiper testimonials-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <article class="testimonial-slide-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text" id="t1">سيد محترف جداً في عمله. طوّر لنا منظومة متكاملة لإدارة المبيعات بـ
+                Laravel وسلّمها في الوقت المحدد. شغل راقي ومتميز. سأتعامل معه دائماً.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">أ.م</div>
+                <div>
+                  <div class="author-name" id="t1-name">أحمد المطيري</div>
+                  <div class="author-role" id="t1-role">صاحب شركة | الرياض، السعودية</div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testimonial-slide-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text" id="t2">تعاملت مع سيد في حملة إعلانية على Facebook وInstagram لمنتجات التجميل.
+                الحملة حققت نتائج رائعة — مبيعاتنا ارتفعت 65% خلال الشهر الأول فقط. شكراً جزيلاً!</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">م.ع</div>
+                <div>
+                  <div class="author-name" id="t2-name">منى العبدالله</div>
+                  <div class="author-role" id="t2-role">مديرة تسويق | الدوحة، قطر</div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testimonial-slide-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text" id="t3">أفضل مطور تعاملت معه حتى الآن. صمم لي موقع شركتي بشكل احترافي جداً
+                وبسعر معقول. متجاوب مع المتطلبات وملتزم بالمواعيد. أنصح به بشدة.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">ك.ح</div>
+                <div>
+                  <div class="author-name" id="t3-name">كريم حسن</div>
+                  <div class="author-role" id="t3-role">رائد أعمال | القاهرة، مصر</div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testimonial-slide-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text" id="t4">Sayed built our company's web platform from scratch using Laravel and
+                React. The quality of work was exceptional — clean code, great UI, and delivered on time. Highly
+                recommended!</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">FK</div>
+                <div>
+                  <div class="author-name" id="t4-name">Fahad Al-Qahtani</div>
+                  <div class="author-role" id="t4-role">CEO | Taif, Saudi Arabia</div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testimonial-slide-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text" id="t5">سيد مش بس مطور — هو استراتيجي. فهم أهداف مشروعنا كويس وقدم حلول
+                مبتكرة. الـ landing pages اللي صممها كانت سبب مباشر في زيادة conversions بنسبة 80%.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">س.أ</div>
+                <div>
+                  <div class="author-name" id="t5-name">سارة الأحمدي</div>
+                  <div class="author-role" id="t5-role">مسوّقة رقمية | مصر</div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="testimonial-slide-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text" id="t6">The Google Ads campaign Sayed managed for our real estate agency in
+                Doha exceeded all our expectations. Lead quality improved significantly and our cost per lead dropped by
+                45%.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">HN</div>
+                <div>
+                  <div class="author-name" id="t6-name">Hamad Al-Naimi</div>
+                  <div class="author-role" id="t6-role">Real Estate Director | Doha, Qatar</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="swiper-pagination" aria-hidden="true"></div>
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </section>
+
+  <!-- ========= FAQ ========= -->
+  <section id="faq">
+    <div class="section-header reveal">
+      <div class="section-tag" id="faq-tag">أسئلة شائعة</div>
+      <h2 class="section-title" id="faq-title">الأسئلة <span>المتكررة</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="faq-shell reveal">
+      <div class="faq-tabs" role="tablist" aria-label="FAQ filter">
+        <button type="button" class="faq-tab active" data-cat="all" id="faq-tab-all">الكل</button>
+        <button type="button" class="faq-tab" data-cat="programming" id="faq-tab-programming">البرمجة</button>
+        <button type="button" class="faq-tab" data-cat="marketing" id="faq-tab-marketing">التسويق</button>
+        <button type="button" class="faq-tab" data-cat="freelancing" id="faq-tab-freelancing">العمل الحر</button>
+        <button type="button" class="faq-tab" data-cat="webdev" id="faq-tab-webdev">تطوير المواقع</button>
+        <button type="button" class="faq-tab" data-cat="ads" id="faq-tab-ads">إدارة الإعلانات</button>
+      </div>
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item" data-category="webdev">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span id="faq1-q">كم يستغرق تطوير موقع إلكتروني؟</span>
+            <span class="faq-icon-wrap" aria-hidden="true"><i class="fas fa-plus faq-icon"></i></span>
+          </div>
+          <div class="faq-a">
+            <div class="faq-a-inner" id="faq1-a">يعتمد على حجم وتعقيد المشروع. الصفحة الواحدة (Landing Page) تستغرق 3-5
+              أيام، والموقع المتكامل من 2-6 أسابيع، والتطبيقات الكبيرة قد تستغرق 2-4 أشهر. أحرص دائماً على الالتزام
+              بالمواعيد المحددة.</div>
+          </div>
+        </div>
+        <div class="faq-item" data-category="webdev">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span id="faq3-q">هل تقدم خدمة الصيانة بعد تسليم المشروع؟</span>
+            <span class="faq-icon-wrap" aria-hidden="true"><i class="fas fa-plus faq-icon"></i></span>
+          </div>
+          <div class="faq-a">
+            <div class="faq-a-inner" id="faq3-a">نعم، أقدم حزم صيانة شهرية تشمل: تحديثات الأمان، إصلاح الأخطاء، وتحديثات
+              المحتوى. كما أقدم ضمان لمدة شهر بعد التسليم يشمل إصلاح أي أخطاء مجاناً.</div>
+          </div>
+        </div>
+        <div class="faq-item" data-category="freelancing">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span id="faq4-q">هل يمكنك العمل مع عملاء خارج مصر؟</span>
+            <span class="faq-icon-wrap" aria-hidden="true"><i class="fas fa-plus faq-icon"></i></span>
+          </div>
+          <div class="faq-a">
+            <div class="faq-a-inner" id="faq4-a">بالتأكيد! أعمل مع عملاء من السعودية، قطر، الإمارات، والكويت بشكل منتظم.
+              التواصل عبر الإنترنت والتسليم الرقمي يجعل المسافة غير عائق. أقبل الدفع بالتحويل البنكي والمنصات الرقمية.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-category="freelancing">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span id="faq5-q">كيف يتم التواصل ومتابعة المشاريع؟</span>
+            <span class="faq-icon-wrap" aria-hidden="true"><i class="fas fa-plus faq-icon"></i></span>
+          </div>
+          <div class="faq-a">
+            <div class="faq-a-inner" id="faq5-a">أستخدم WhatsApp للتواصل السريع، وأقدم تقارير دورية عن مسيرة العمل. يمكن
+              التواصل عبر المكالمات الصوتية والفيديو لمناقشة التفاصيل. أضمن الرد خلال ساعات العمل بحد أقصى.</div>
+          </div>
+        </div>
+        <div class="faq-item" data-category="programming">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span id="faq7-q">ما التقنيات التي تعتمد عليها في التطوير؟</span>
+            <span class="faq-icon-wrap" aria-hidden="true"><i class="fas fa-plus faq-icon"></i></span>
+          </div>
+          <div class="faq-a">
+            <div class="faq-a-inner" id="faq7-a">أركز على Laravel و PHP في الباكند، وReact و JavaScript الحديث في
+              الفرونتند، مع MySQL و REST APIs. أهتم بكتابة كود نظيف، قابل للصيانة، وآمن — مع اختبارات مناسبة حسب حجم
+              المشروع.</div>
+          </div>
+        </div>
+        <div class="faq-item" data-category="ads">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span id="faq9-q">ما المنصات التي تدير عليها الإعلانات؟</span>
+            <span class="faq-icon-wrap" aria-hidden="true"><i class="fas fa-plus faq-icon"></i></span>
+          </div>
+          <div class="faq-a">
+            <div class="faq-a-inner" id="faq9-a">Facebook و Instagram و TikTok و Snapchat، بالإضافة إلى Google و YouTube
+              Ads. أختار المزيج المناسب لطبيعة منتجك وميزانيتك، مع تقارير أداء دورية وتوصيات تحسين مستمرة.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= CONTACT ========= -->
+  <section id="contact">
+    <div class="section-header reveal">
+      <div class="section-tag" id="contact-tag">تواصل معي</div>
+      <h2 class="section-title" id="contact-title">لنبدأ <span>مشروعك</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a href="https://wa.me/201023838099" target="_blank" class="contact-item">
+          <div class="contact-icon wa"><i class="fab fa-whatsapp"></i></div>
+          <div class="contact-text">
+            <div class="contact-label">WhatsApp</div>
+            <div class="contact-val">01023838099</div>
+          </div>
+          <i class="fas fa-arrow-left" style="color:var(--text-secondary);font-size:0.8rem"></i>
+        </a>
+        <a href="tel:+201023838099" class="contact-item">
+          <div class="contact-icon ph"><i class="fas fa-phone"></i></div>
+          <div class="contact-text">
+            <div class="contact-label" id="phone-label">هاتف</div>
+            <div class="contact-val">+20 102 383 8099</div>
+          </div>
+          <i class="fas fa-arrow-left" style="color:var(--text-secondary);font-size:0.8rem"></i>
+        </a>
+        <a href="https://www.facebook.com/SayedTZyada/" target="_blank" class="contact-item">
+          <div class="contact-icon fb"><i class="fab fa-facebook"></i></div>
+          <div class="contact-text">
+            <div class="contact-label">Facebook</div>
+            <div class="contact-val">SayedTZyada</div>
+          </div>
+          <i class="fas fa-arrow-left" style="color:var(--text-secondary);font-size:0.8rem"></i>
+        </a>
+        <a href="https://www.instagram.com/sayed_tarekz/" target="_blank" class="contact-item">
+          <div class="contact-icon ig"><i class="fab fa-instagram"></i></div>
+          <div class="contact-text">
+            <div class="contact-label">Instagram</div>
+            <div class="contact-val">sayed_tarekz</div>
+          </div>
+          <i class="fas fa-arrow-left" style="color:var(--text-secondary);font-size:0.8rem"></i>
+        </a>
+        <a href="https://github.com/Sayed-tarek" target="_blank" class="contact-item">
+          <div class="contact-icon gh"><i class="fab fa-github"></i></div>
+          <div class="contact-text">
+            <div class="contact-label">GitHub</div>
+            <div class="contact-val">Sayed-tarek</div>
+          </div>
+          <i class="fas fa-arrow-left" style="color:var(--text-secondary);font-size:0.8rem"></i>
+        </a>
+        <a href="mailto:your@email.com" class="contact-item">
+          <div class="contact-icon ph"><i class="fas fa-envelope"></i></div>
+          <div class="contact-text">
+            <div class="contact-label">Email</div>
+            <div class="contact-val">your@email.com</div>
+          </div>
+          <i class="fas fa-arrow-left" style="color:var(--text-secondary);font-size:0.8rem"></i>
+        </a>
+      </div>
+      <div class="contact-form reveal">
+        <div class="form-row">
+          <div class="form-group">
+            <label id="lbl-name">الاسم</label>
+            <input type="text" id="inp-name" placeholder="اسمك الكريم" />
+          </div>
+          <div class="form-group">
+            <label id="lbl-phone">رقم الهاتف</label>
+            <input type="tel" id="inp-phone" placeholder="+966 5X XXX XXXX" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label id="lbl-email">البريد الإلكتروني</label>
+          <input type="email" id="inp-email" placeholder="email@example.com" />
+        </div>
+        <div class="form-group">
+          <label id="lbl-service">الخدمة المطلوبة</label>
+          <select id="inp-service">
+            <option id="svc-opt0">اختر الخدمة...</option>
+            <option id="svc-opt1">تطوير موقع إلكتروني</option>
+            <option id="svc-opt2">Full Stack Application</option>
+            <option id="svc-opt3">Landing Page</option>
+            <option id="svc-opt4">إدارة إعلانات ممولة</option>
+            <option id="svc-opt5">Google Ads</option>
+            <option id="svc-opt6">استشارة تسويقية</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label id="lbl-msg">تفاصيل المشروع</label>
+          <textarea id="inp-msg" placeholder="أخبرني عن مشروعك، متطلباتك، وميزانيتك..."></textarea>
+        </div>
+        <button class="btn-primary" onclick="submitForm()" style="width:100%;justify-content:center">
+          <i class="fas fa-paper-plane"></i> <span id="submit-btn">إرسال الرسالة</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= FOOTER ========= -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">ENG Sayed Tarek</div>
+        <p class="footer-desc" id="footer-desc">مطور Full Stack وميديا باير محترف. أجمع بين قوة البرمجة وذكاء التسويق
+          الرقمي لبناء حلول تحقق نتائج حقيقية.</p>
+        <div class="social-links" style="margin-top:20px">
+          <a href="https://www.facebook.com/SayedTZyada/" target="_blank" class="social-link social-fb"><i
+              class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/sayed_tarekz/" target="_blank" class="social-link social-ig"><i
+              class="fab fa-instagram"></i></a>
+          <a href="https://github.com/Sayed-tarek" target="_blank" class="social-link social-gh"><i
+              class="fab fa-github"></i></a>
+          <a href="https://wa.me/201023838099" target="_blank" class="social-link social-wa"><i
+              class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-link social-li" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 id="footer-links-title">روابط سريعة</h4>
+        <ul class="footer-links">
+          <li><a href="#about"><i class="fas fa-chevron-left"></i> <span id="fl1">عني</span></a></li>
+          <li><a href="#skills"><i class="fas fa-chevron-left"></i> <span id="fl2">المهارات</span></a></li>
+          <li><a href="#services"><i class="fas fa-chevron-left"></i> <span id="fl3">الخدمات</span></a></li>
+          <li><a href="#projects"><i class="fas fa-chevron-left"></i> <span id="fl4">المشاريع</span></a></li>
+          <li><a href="#contact"><i class="fas fa-chevron-left"></i> <span id="fl5">تواصل</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 id="footer-services-title">الخدمات</h4>
+        <ul class="footer-links">
+          <li><a href="#services"><i class="fas fa-chevron-left"></i> <span id="fs1">تطوير المواقع</span></a></li>
+          <li><a href="#services"><i class="fas fa-chevron-left"></i> <span id="fs2">Full Stack Solutions</span></a>
+          </li>
+          <li><a href="#services"><i class="fas fa-chevron-left"></i> <span id="fs3">إعلانات Facebook</span></a></li>
+          <li><a href="#services"><i class="fas fa-chevron-left"></i> <span id="fs4">Google Ads</span></a></li>
+          <li><a href="assets/cv.pdf" download><i class="fas fa-chevron-left"></i> <span id="fs5">تحميل CV</span></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy" style="margin: auto;" id="footer-copy">© 2026 <a href="https://wa.me/201023838099"
+          style="color: #FFFfff; text-decoration: none; ">ENG Sayed Tarek</a> — جميع الحقوق محفوظة</div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a href="https://wa.me/201023838099" target="_blank" class="float-wa"><i class="fab fa-whatsapp"></i></a>
+  <button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    // ===== STATE =====
+    let lang = 'ar';
+    let darkMode = true;
+    let testimonialsSwiper = null;
+
+    // ===== TRANSLATIONS =====
+    const T = {
+      ar: {
+        'hero-badge': 'متاح للعمل الحر والتوظيف',
+        'hero-desc': 'مطور Full Stack محترف وميديا باير خبير — أجمع بين قوة البرمجة وذكاء التسويق الرقمي لبناء حلول متكاملة تحقق نتائج حقيقية وملموسة.',
+        'hero-contact-btn': 'تواصل معي',
+        'cv-btn-text': 'تحميل السيرة الذاتية',
+        'about-cv': 'تحميل السيرة الذاتية',
+        'stat1': '+ مشروع منجز', 'stat2': '+ عميل راضٍ', 'stat3': '+ سنوات خبرة', 'stat4': '% معدل رضا',
+        'about-tag': 'من أنا', 'about-title': 'ENG Sayed Tarek', 'about-subtitle': 'مطور Full Stack & متخصص تسويق رقمي',
+        'about-p1': 'أنا ENG Sayed Tarek — مطور Full Stack ومسوّق رقمي محترف من مصر. أجمع بين عالمين متكاملين: قوة البرمجة وذكاء التسويق. أبني مواقع وتطبيقات ويب عالية الجودة بتقنيات Laravel و React، وفي نفس الوقت أدير حملات إعلانية ممولة احترافية على جميع المنصات.',
+        'about-p2': 'تدربت في مدرسة باسم (باسم مجدي) وQOTP Marketing (محمد قطب) في التسويق الرقمي، ولدي خبرة فعلية في العمل الحر مع عملاء من مصر والسعودية وقطر.',
+        'info-loc-l': 'الموقع', 'info-loc-v': 'المنصورة، مصر',
+        'info-avail-l': 'التوافر', 'info-avail-v': 'متاح الآن ✓',
+        'info-exp-l': 'الخبرة', 'info-exp-v': '+3 سنوات',
+        'info-lang-l': 'اللغات', 'info-lang-v': 'العربية، الإنجليزية',
+        'skills-tag': 'قدراتي التقنية', 'skills-title': 'المهارات & <span>التقنيات</span>',
+        'dev-skills-title': 'مهارات التطوير', 'mkt-skills-title': 'مهارات التسويق',
+        'cnt1': 'مشروع منجز', 'cnt2': 'عميل راضٍ', 'cnt3': 'ألف ريال إنفاق إعلاني مُدار', 'cnt4': 'تقنيات أتقنها',
+        'services-tag': 'ماذا أقدم', 'services-title': 'الخدمات <span>الاحترافية</span>',
+        'svc1-t': 'تطوير المواقع الإلكترونية', 'svc1-d': 'بناء مواقع احترافية وسريعة وآمنة بأحدث التقنيات، مع تصميم عصري ومتجاوب مع جميع الأجهزة.',
+        'svc2-t': 'حلول Full Stack متكاملة', 'svc2-d': 'تطوير تطبيقات ويب كاملة من الفكرة حتى الإطلاق، بما في ذلك APIs والواجهات والقواعد البيانات.',
+        'svc3-t': 'تصميم Landing Pages', 'svc3-d': 'صفحات هبوط عالية التحويل مصممة لتحقيق أهدافك التسويقية وتحويل الزوار إلى عملاء.',
+        'svc4-t': 'إدارة الإعلانات الممولة', 'svc4-d': 'إدارة احترافية لحملات فيسبوك وإنستقرام وتيك توك وسناب شات بهدف تحقيق أفضل عائد استثماري.',
+        'svc5-t': 'Google & YouTube Ads', 'svc5-d': 'حملات إعلانية على جوجل ويوتيوب لاستهداف العملاء في لحظة البحث وتحقيق نتائج فورية.',
+        'svc6-t': 'تحليل وتحسين الأداء', 'svc6-d': 'تحليل بيانات الحملات والمواقع، تقارير مفصلة، وتحسين مستمر لتحقيق أفضل النتائج.',
+        'projects-tag': 'أعمالي', 'projects-title': 'مشاريع <span>مختارة</span>',
+        'proj1-t': 'منصة تجارة إلكترونية متكاملة', 'proj1-d': 'متجر إلكتروني كامل ببوابات دفع، لوحة تحكم، وإدارة مخزون احترافية.',
+        'proj2-t': 'حملة إعلانية - قطاع العقارات', 'proj2-d': 'حملة Facebook Ads لشركة عقارية في الرياض — ROAS 4.2x وتخفيض تكلفة الاكتساب بنسبة 38%.',
+        'proj3-t': 'نظام إدارة عيادات طبية', 'proj3-d': 'نظام متكامل لإدارة المواعيد والمرضى والأطباء مع لوحة تحكم شاملة وتقارير.',
+        'proj4-t': 'حملة TikTok Ads - تجارة إلكترونية', 'proj4-d': 'حملة TikTok & Snapchat لمتجر إلكتروني — وصل لـ 200K+ مشاهدة وتحقيق 5x عائد استثماري.',
+        'proj5-t': 'منصة تعليمية أونلاين', 'proj5-d': 'منصة تعليمية كاملة بنظام دورات وامتحانات وشهادات إتمام وبوابة دفع.',
+        'proj6-t': 'صفحات هبوط عالية التحويل', 'proj6-d': 'تصميم وبرمجة عشرات صفحات الهبوط لحملات إعلانية متنوعة بمعدلات تحويل عالية.',
+        'proj-view': 'معاينة', 'proj-results': 'النتائج', 'proj-view2': 'معاينة', 'proj-results2': 'النتائج',
+        'test-tag': 'ماذا قالوا', 'test-title': 'آراء <span>العملاء</span>',
+        't1': 'سيد محترف جداً في عمله. طوّر لنا منظومة متكاملة لإدارة المبيعات بـ Laravel وسلّمها في الوقت المحدد. شغل راقي ومتميز. سأتعامل معه دائماً.',
+        't1-name': 'أحمد المطيري', 't1-role': 'صاحب شركة | الرياض، السعودية',
+        't2': 'تعاملت مع سيد في حملة إعلانية على Facebook وInstagram لمنتجات التجميل. الحملة حققت نتائج رائعة — مبيعاتنا ارتفعت 65% خلال الشهر الأول فقط.',
+        't2-name': 'منى العبدالله', 't2-role': 'مديرة تسويق | الدوحة، قطر',
+        't3': 'أفضل مطور تعاملت معه حتى الآن. صمم لي موقع شركتي بشكل احترافي جداً وبسعر معقول. متجاوب مع المتطلبات وملتزم بالمواعيد. أنصح به بشدة.',
+        't3-name': 'كريم حسن', 't3-role': 'رائد أعمال | القاهرة، مصر',
+        't4': 'Sayed built our company\'s web platform from scratch using Laravel and React. The quality of work was exceptional — clean code, great UI, and delivered on time.',
+        't4-name': 'Fahad Al-Qahtani', 't4-role': 'CEO | Taif, Saudi Arabia',
+        't5': 'سيد مش بس مطور — هو استراتيجي. فهم أهداف مشروعنا كويس وقدم حلول مبتكرة. الـ landing pages اللي صممها كانت سبب مباشر في زيادة conversions بنسبة 80%.',
+        't5-name': 'سارة الأحمدي', 't5-role': 'مسوّقة رقمية | مصر',
+        't6': 'The Google Ads campaign Sayed managed for our real estate agency in Doha exceeded all our expectations. Lead quality improved and our cost per lead dropped by 45%.',
+        't6-name': 'Hamad Al-Naimi', 't6-role': 'Real Estate Director | Doha, Qatar',
+        'faq-tag': 'أسئلة شائعة', 'faq-title': 'الأسئلة <span>المتكررة</span>',
+        'faq1-q': 'كيف تضمن جودة وأداء الموقع أو التطبيق؟', 'faq1-a': 'أعتمد على أحدث التقنيات مثل Laravel و React، مع الالتزام بمعايير الكود النظيف وتحسين سرعة التحميل لضمان تجربة مستخدم سريعة وآمنة ومطابقة للمعايير العالمية.',
+        'faq2-q': 'ما هي مراحل العمل على مشروع برمجي متكامل؟', 'faq2-a': 'نبدأ بفهم المتطلبات وتحليلها، ثم تصميم واجهة المستخدم، مروراً بتطوير الواجهات وقواعد البيانات، وأخيراً الاختبار الدقيق والإطلاق لضمان تسليم مشروع احترافي.',
+        'faq3-q': 'كيف يتم قياس نجاح الحملات الإعلانية؟', 'faq3-a': 'لا نعتمد على الإعجابات فقط، بل نركز على العائد على الاستثمار (ROAS) وتكلفة اكتساب العميل (CPA)، مع التحليل المستمر لتحسين الحملات وزيادة المبيعات والتحويلات.',
+        'faq4-q': 'كيف يتم متابعة سير العمل والمستجدات معي؟', 'faq4-a': 'أؤمن بأن التواصل الفعال هو أساس النجاح. أقدم تقارير دورية ومتابعة مستمرة عبر WhatsApp أو اجتماعات دورية لاطلاعك على تقدم المشروع خطوة بخطوة وبشفافية تامة.',
+        'faq5-q': 'هل يتم تقديم الدعم الفني بعد تسليم المشروع؟', 'faq5-a': 'نعم، أوفر فترة ضمان مجانية بعد التسليم للتأكد من استقرار الأداء، مع إمكانية التعاقد على خدمات صيانة مستمرة لضمان التحديثات والأمان المستقبلي.',
+        'faq6-q': 'هل يتم تهيئة الموقع لمحركات البحث (SEO)؟', 'faq6-a': 'بالتأكيد، أحرص على بناء المواقع بهيكلة صديقة لمحركات البحث، واستخدام الوسوم الدلالية، وتحسين سرعة الصفحة لضمان أرشفة ممتازة وظهور أفضل في Google.',
+        'faq-tab-all': 'الكل', 'faq-tab-programming': 'البرمجة', 'faq-tab-marketing': 'التسويق', 'faq-tab-freelancing': 'العمل الحر', 'faq-tab-pricing': 'إدارة المشاريع', 'faq-tab-webdev': 'تطوير المواقع', 'faq-tab-ads': 'إدارة الإعلانات',
+        'faq7-q': 'ما هي المنصات التي تديرون الإعلانات عليها؟', 'faq7-a': 'ندير الحملات باحترافية على Google Ads للبحث، و Facebook و Instagram لبناء العلامة التجارية، بالإضافة إلى TikTok للوصول لشريحة أوسع وتوليد العملاء بفعالية.',
+        'faq8-q': 'كيف يتم تسعير المشاريع البرمجية أو إدارة الإعلانات؟', 'faq8-a': 'يتم التسعير بناءً على نطاق العمل والميزات المطلوبة. أقدم عرض سعر مفصل وواضح بعد دراسة متطلبات مشروعك، مع تحديد جدول زمني مرن وموثوق لضمان حق العميل.',
+        'faq9-q': 'هل تقدم استراتيجية تسويقية متكاملة؟', 'faq9-a': 'نعم، أقدم استراتيجية تبدأ من دراسة المنافسين وتحديد الجمهور، وصولاً إلى صياغة الرسالة التسويقية واختبار أفضل التصاميم لتحقيق أقصى استفادة وعائد (ROI).',
+        'contact-tag': 'تواصل معي', 'contact-title': 'لنبدأ <span>مشروعك</span>',
+        'phone-label': 'هاتف',
+        'lbl-name': 'الاسم', 'lbl-phone': 'رقم الهاتف', 'lbl-email': 'البريد الإلكتروني', 'lbl-service': 'الخدمة المطلوبة', 'lbl-msg': 'تفاصيل المشروع',
+        'svc-opt0': 'اختر الخدمة...', 'svc-opt1': 'تطوير موقع إلكتروني', 'svc-opt2': 'Full Stack Application', 'svc-opt3': 'Landing Page', 'svc-opt4': 'إدارة إعلانات ممولة', 'svc-opt5': 'Google Ads', 'svc-opt6': 'استشارة تسويقية',
+        'inp-name': 'اسمك الكريم', 'inp-phone': '+966 5X XXX XXXX', 'inp-email': 'email@example.com', 'inp-msg': 'أخبرني عن مشروعك، متطلباتك، وميزانيتك...',
+        'submit-btn': 'إرسال الرسالة',
+        'footer-desc': 'مطور Full Stack وميديا باير محترف. أجمع بين قوة البرمجة وذكاء التسويق الرقمي لبناء حلول تحقق نتائج حقيقية.',
+        'footer-links-title': 'روابط سريعة', 'footer-services-title': 'الخدمات',
+        'fl1': 'عني', 'fl2': 'المهارات', 'fl3': 'الخدمات', 'fl4': 'المشاريع', 'fl5': 'تواصل',
+        'fs1': 'تطوير المواقع', 'fs2': 'Full Stack Solutions', 'fs3': 'إعلانات Facebook', 'fs4': 'Google Ads', 'fs5': 'تحميل CV',
+        'footer-copy': '© 2026 ENG Sayed Tarek — جميع الحقوق محفوظة',
+        'load-text': 'جاري التحميل...',
+        'hero-tag': '⚡ Full Stack + Marketing',
+        'typing-texts': ['مطور Full Stack محترف', 'ميديا باير خبير', 'Laravel & React Developer', 'متخصص إعلانات ممولة', 'مطور PHP & MySQL']
+      },
+      en: {
+        'hero-badge': 'Available for Freelance & Remote Work',
+        'hero-desc': 'Professional Full Stack Developer & Expert Media Buyer — combining the power of coding with digital marketing intelligence to build complete solutions that deliver real, measurable results.',
+        'hero-contact-btn': 'Contact Me',
+        'cv-btn-text': 'Download CV',
+        'about-cv': 'Download CV',
+        'stat1': '+ Projects Done', 'stat2': '+ Happy Clients', 'stat3': '+ Years Exp.', 'stat4': '% Satisfaction',
+        'about-tag': 'Who I Am', 'about-title': 'ENG Sayed Tarek', 'about-subtitle': 'Full Stack Developer & Digital Marketing Specialist',
+        'about-p1': 'I\'m ENG Sayed Tarek — a professional Full Stack Developer and Digital Marketing specialist from Egypt. I bridge two powerful worlds: programming and marketing. I build high-quality websites and web applications using Laravel and React, while also managing professional paid advertising campaigns across all major platforms.',
+        'about-p2': 'Trained at Bassem School (Bassem Magdy) and QOTP Marketing (Mohamed Kotb) in digital marketing, with hands-on freelance experience serving clients from Egypt, Saudi Arabia, and Qatar.',
+        'info-loc-l': 'Location', 'info-loc-v': 'Mansoura, Egypt',
+        'info-avail-l': 'Availability', 'info-avail-v': 'Available Now ✓',
+        'info-exp-l': 'Experience', 'info-exp-v': '3+ Years',
+        'info-lang-l': 'Languages', 'info-lang-v': 'Arabic, English',
+        'skills-tag': 'My Technical Capabilities', 'skills-title': 'Skills & <span>Technologies</span>',
+        'dev-skills-title': 'Development Skills', 'mkt-skills-title': 'Marketing Skills',
+        'cnt1': 'Projects Done', 'cnt2': 'Happy Clients', 'cnt3': 'K Ad Budget Managed', 'cnt4': 'Tech Stacks Mastered',
+        'services-tag': 'What I Offer', 'services-title': '<span>Professional</span> Services',
+        'svc1-t': 'Website Development', 'svc1-d': 'Building professional, fast, and secure websites with modern technologies — fully responsive across all devices.',
+        'svc2-t': 'Full Stack Solutions', 'svc2-d': 'End-to-end web application development from concept to launch, including APIs, frontends, and databases.',
+        'svc3-t': 'Landing Page Design', 'svc3-d': 'High-converting landing pages crafted to achieve your marketing goals and turn visitors into paying customers.',
+        'svc4-t': 'Paid Ads Management', 'svc4-d': 'Professional management of Facebook, Instagram, TikTok, and Snapchat campaigns to maximize your ROI.',
+        'svc5-t': 'Google & YouTube Ads', 'svc5-d': 'Google and YouTube advertising campaigns targeting customers at the exact moment they search, delivering immediate results.',
+        'svc6-t': 'Performance Analysis', 'svc6-d': 'In-depth campaign and website data analysis, detailed reports, and continuous optimization for best results.',
+        'projects-tag': 'My Work', 'projects-title': '<span>Selected</span> Projects',
+        'proj1-t': 'Full E-Commerce Platform', 'proj1-d': 'Complete online store with payment gateways, admin dashboard, and professional inventory management.',
+        'proj2-t': 'Real Estate Ad Campaign', 'proj2-d': 'Facebook Ads campaign for a Riyadh real estate firm — achieved 4.2x ROAS and reduced acquisition cost by 38%.',
+        'proj3-t': 'Medical Clinic Management', 'proj3-d': 'Complete system for managing appointments, patients, and doctors with a comprehensive dashboard and reports.',
+        'proj4-t': 'TikTok Ads - E-Commerce', 'proj4-d': 'TikTok & Snapchat campaign for an online store — reached 200K+ views and achieved 5x ROI.',
+        'proj5-t': 'Online Learning Platform', 'proj5-d': 'Full learning platform with courses, exams, completion certificates, and payment gateway.',
+        'proj6-t': 'High-Converting Landing Pages', 'proj6-d': 'Designing and developing dozens of landing pages for various ad campaigns with high conversion rates.',
+        'proj-view': 'Preview', 'proj-results': 'Results', 'proj-view2': 'Preview', 'proj-results2': 'Results',
+        'test-tag': 'What They Say', 'test-title': 'Client <span>Testimonials</span>',
+        't1': 'Sayed is extremely professional. He developed a complete sales management system with Laravel and delivered it on time. The work quality was exceptional. I\'ll always work with him.',
+        't1-name': 'Ahmed Al-Mutairi', 't1-role': 'Business Owner | Riyadh, Saudi Arabia',
+        't2': 'I worked with Sayed on a Facebook & Instagram campaign for beauty products. The campaign delivered outstanding results — our sales increased by 65% in the first month alone!',
+        't2-name': 'Mona Al-Abdullah', 't2-role': 'Marketing Manager | Doha, Qatar',
+        't3': 'Best developer I\'ve ever worked with. He built my company website professionally and at a reasonable price. Responsive to requirements and committed to deadlines. Highly recommended.',
+        't3-name': 'Kareem Hassan', 't3-role': 'Entrepreneur | Cairo, Egypt',
+        't4': 'Sayed built our company\'s web platform from scratch using Laravel and React. The quality of work was exceptional — clean code, great UI, and delivered on time.',
+        't4-name': 'Fahad Al-Qahtani', 't4-role': 'CEO | Taif, Saudi Arabia',
+        't5': 'Sayed is not just a developer — he\'s a strategist. He understood our project goals perfectly and provided innovative solutions. The landing pages he designed directly caused an 80% increase in conversions.',
+        't5-name': 'Sarah Al-Ahmadi', 't5-role': 'Digital Marketer | Egypt',
+        't6': 'The Google Ads campaign Sayed managed for our real estate agency in Doha exceeded all our expectations. Lead quality improved and our cost per lead dropped by 45%.',
+        't6-name': 'Hamad Al-Naimi', 't6-role': 'Real Estate Director | Doha, Qatar',
+        'faq-tag': 'Common Questions', 'faq-title': 'Frequently <span>Asked Questions</span>',
+        'faq1-q': 'How do you ensure the quality and performance of the app?', 'faq1-a': 'I rely on modern tech stacks like Laravel and React, strictly following Clean Code standards and performance optimization to ensure a fast, secure, and world-class user experience.',
+        'faq2-q': 'What is the workflow for a full-stack project?', 'faq2-a': 'We start with requirement analysis, move to UI/UX design, then frontend and backend development, and finally rigorous testing and deployment to deliver a flawless professional product.',
+        'faq3-q': 'How do you measure the success of ad campaigns?', 'faq3-a': 'I don\'t just look at likes or views. I focus on Return on Ad Spend (ROAS) and Cost Per Acquisition (CPA), continuously optimizing campaigns to maximize actual sales and conversions.',
+        'faq4-q': 'How do we communicate and track project progress?', 'faq4-a': 'Effective communication is key. I provide regular progress reports and continuous updates via WhatsApp or scheduled meetings, keeping you informed at every step with complete transparency.',
+        'faq5-q': 'Do you provide technical support after delivery?', 'faq5-a': 'Yes, I offer a free warranty period post-delivery to ensure stability. I also offer ongoing maintenance contracts for future updates, security, and continuous improvements.',
+        'faq6-q': 'Are your websites optimized for search engines (SEO)?', 'faq6-a': 'Absolutely. I build websites with SEO-friendly architecture, utilizing Semantic HTML and page speed optimization to ensure excellent indexing and higher visibility on Google.',
+        'faq-tab-all': 'All', 'faq-tab-programming': 'Programming', 'faq-tab-marketing': 'Marketing', 'faq-tab-freelancing': 'Freelancing', 'faq-tab-pricing': 'Project Management', 'faq-tab-webdev': 'Web Development', 'faq-tab-ads': 'Ads Management',
+        'faq7-q': 'Which advertising platforms do you manage?', 'faq7-a': 'I professionally manage Google Ads for search intent, Facebook and Instagram for brand building and lead generation, and TikTok to effectively reach a broader demographic.',
+        'faq8-q': 'How do you price software projects or ad management?', 'faq8-a': 'Pricing is based on the project scope and required features. I provide a detailed, transparent proposal after studying your requirements, along with a reliable and flexible timeline.',
+        'faq9-q': 'Do you provide a complete marketing strategy?', 'faq9-a': 'Yes, I offer a comprehensive strategy starting from competitor analysis and audience targeting, to crafting the right copywriting and A/B testing designs to achieve maximum ROI.',
+        'contact-tag': 'Get In Touch', 'contact-title': 'Let\'s Start <span>Your Project</span>',
+        'phone-label': 'Phone',
+        'lbl-name': 'Full Name', 'lbl-phone': 'Phone Number', 'lbl-email': 'Email Address', 'lbl-service': 'Required Service', 'lbl-msg': 'Project Details',
+        'svc-opt0': 'Select a service...', 'svc-opt1': 'Website Development', 'svc-opt2': 'Full Stack Application', 'svc-opt3': 'Landing Page', 'svc-opt4': 'Paid Ads Management', 'svc-opt5': 'Google Ads', 'svc-opt6': 'Marketing Consultation',
+        'inp-name': 'Your Full Name', 'inp-phone': '+966 5X XXX XXXX', 'inp-email': 'email@example.com', 'inp-msg': 'Tell me about your project, requirements, and budget...',
+        'submit-btn': 'Send Message',
+        'footer-desc': 'Professional Full Stack Developer & Media Buyer. Combining the power of coding with digital marketing intelligence to build solutions that deliver real results.',
+        'footer-links-title': 'Quick Links', 'footer-services-title': 'Services',
+        'fl1': 'About', 'fl2': 'Skills', 'fl3': 'Services', 'fl4': 'Projects', 'fl5': 'Contact',
+        'fs1': 'Web Development', 'fs2': 'Full Stack Solutions', 'fs3': 'Facebook Ads', 'fs4': 'Google Ads', 'fs5': 'Download CV',
+        'footer-copy': '© 2026 ENG Sayed Tarek — All Rights Reserved',
+        'load-text': 'Loading...',
+        'hero-tag': '⚡ Full Stack + Marketing',
+        'typing-texts': ['Full Stack Developer', 'Expert Media Buyer', 'Laravel & React Developer', 'Paid Ads Specialist', 'PHP & MySQL Engineer']
+      }
+    };
+
+    // ===== TYPING EFFECT =====
+    let typingTexts, typingIdx = 0, charIdx = 0, deleting = false;
+    function runTyping() {
+      typingTexts = T[lang]['typing-texts'];
+      const el = document.getElementById('typed-text');
+      if (!el) return;
+      const cur = typingTexts[typingIdx];
+      if (!deleting) {
+        el.textContent = cur.slice(0, ++charIdx);
+        if (charIdx === cur.length) { deleting = true; setTimeout(runTyping, 2000); return; }
+      } else {
+        el.textContent = cur.slice(0, --charIdx);
+        if (charIdx === 0) { deleting = false; typingIdx = (typingIdx + 1) % typingTexts.length; }
+      }
+      setTimeout(runTyping, deleting ? 50 : 90);
+    }
+
+    // ===== LANGUAGE TOGGLE =====
+    function toggleLang() {
+      lang = lang === 'ar' ? 'en' : 'ar';
+      const body = document.getElementById('body');
+      const html = document.documentElement;
+      if (lang === 'en') {
+        html.setAttribute('lang', 'en'); html.setAttribute('dir', 'ltr');
+        body.classList.add('ltr'); body.classList.remove('rtl');
+        document.getElementById('lang-btn').textContent = 'ع';
+      } else {
+        html.setAttribute('lang', 'ar'); html.setAttribute('dir', 'rtl');
+        body.classList.remove('ltr'); body.classList.add('rtl');
+        document.getElementById('lang-btn').textContent = 'EN';
+      }
+      applyTranslations();
+      if (testimonialsSwiper) testimonialsSwiper.update();
+      charIdx = 0; deleting = false; typingIdx = 0;
+      clearTimeout(window._typingTimer);
+      runTyping();
+    }
+
+    function applyTranslations() {
+      const t = T[lang];
+      for (const [id, val] of Object.entries(t)) {
+        if (id === 'typing-texts') continue;
+        const el = document.getElementById(id);
+        if (!el) continue;
+        if (id.includes('title') || id.includes('desc') || id.includes('about-p') || id.includes('faq-a') || id.includes('footer-desc') || id === 'hero-desc') {
+          el.innerHTML = val;
+        } else if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+          el.placeholder = val;
+        } else {
+          el.textContent = val;
+        }
+      }
+      // Nav links
+      document.querySelectorAll('[data-ar]').forEach(el => {
+        el.textContent = lang === 'ar' ? el.dataset.ar : el.dataset.en;
+      });
+      // Footer chevrons direction
+      document.querySelectorAll('.footer-links .fa-chevron-left').forEach(i => {
+        i.className = lang === 'ar' ? 'fas fa-chevron-left' : 'fas fa-chevron-right';
+      });
+    }
+
+    // ===== THEME TOGGLE =====
+    function toggleTheme() {
+      darkMode = !darkMode;
+      document.getElementById('body').classList.toggle('light-mode', !darkMode);
+      document.getElementById('theme-btn').textContent = darkMode ? '☀' : '🌙';
+    }
+
+    // ===== MOBILE MENU =====
+    function toggleMenu() {
+      document.getElementById('mobile-menu').classList.toggle('open');
+    }
+
+    // ===== SCROLL =====
+    window.addEventListener('scroll', () => {
+      const scrollPct = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+      document.getElementById('scroll-progress').style.width = scrollPct + '%';
+      const st = document.getElementById('scroll-top');
+      if (window.scrollY > 400) st.classList.add('visible'); else st.classList.remove('visible');
+      const nav = document.getElementById('navbar');
+      if (window.scrollY > 60) nav.classList.add('scrolled'); else nav.classList.remove('scrolled');
+      // Reveal
+      document.querySelectorAll('.reveal').forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight - 80) el.classList.add('visible');
+      });
+      // Skill bars
+      document.querySelectorAll('.skill-fill').forEach(bar => {
+        if (!bar.style.width || bar.style.width === '0px' || bar.style.width === '0%') {
+          if (bar.getBoundingClientRect().top < window.innerHeight) {
+            bar.style.width = bar.dataset.width + '%';
+          }
+        }
+      });
+      // Counters
+      document.querySelectorAll('.counter').forEach(el => {
+        if (!el.dataset.done && el.getBoundingClientRect().top < window.innerHeight) {
+          el.dataset.done = true;
+          animateCounter(el);
+        }
+      });
+    });
+
+    // ===== COUNTER =====
+    function animateCounter(el) {
+      const target = +el.dataset.target;
+      const dur = 1800;
+      const start = Date.now();
+      const tick = () => {
+        const p = Math.min((Date.now() - start) / dur, 1);
+        el.textContent = Math.floor(p * target);
+        if (p < 1) requestAnimationFrame(tick);
+        else el.textContent = target;
+      };
+      requestAnimationFrame(tick);
+    }
+
+    // ===== TESTIMONIALS SWIPER =====
+    function initTestimonialsSwiper() {
+      if (typeof Swiper === 'undefined' || testimonialsSwiper) return;
+      const root = document.querySelector('.testimonials-swiper');
+      if (!root) return;
+      testimonialsSwiper = new Swiper('.testimonials-swiper', {
+        loop: true,
+        speed: 1000,
+        spaceBetween: 24,
+        autoplay: { delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true },
+        grabCursor: true,
+        watchOverflow: true,
+        pagination: { el: '.testimonials-swiper .swiper-pagination', clickable: true },
+        navigation: {
+          nextEl: '.testimonials-wrap .swiper-button-next',
+          prevEl: '.testimonials-wrap .swiper-button-prev',
+        },
+        breakpoints: {
+          0: { slidesPerView: 1.05, centeredSlides: true, spaceBetween: 16 },
+          560: { slidesPerView: 1.2, centeredSlides: true, spaceBetween: 20 },
+          880: { slidesPerView: 1.5, centeredSlides: true, spaceBetween: 24 },
+          1100: { slidesPerView: 2.2, centeredSlides: true, spaceBetween: 30 }
+        }
+      });
+    }
+
+    // ===== FAQ FILTER =====
+    function setFaqCategory(cat) {
+      document.querySelectorAll('.faq-tab').forEach(btn => btn.classList.toggle('active', btn.dataset.cat === cat));
+      document.querySelectorAll('#faq-list .faq-item').forEach(item => {
+        const c = item.getAttribute('data-category');
+        const show = cat === 'all' || c === cat;
+        item.classList.toggle('faq-hidden', !show);
+        if (!show) item.classList.remove('open');
+      });
+    }
+
+    // ===== FAQ =====
+    function toggleFaq(q) {
+      const item = q.closest('.faq-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+
+    // ===== FORM SUBMIT =====
+    function submitForm() {
+      const name = document.getElementById('inp-name').value;
+      const phone = document.getElementById('inp-phone').value;
+      const msg = document.getElementById('inp-msg').value;
+      if (!name || !msg) {
+        alert(lang === 'ar' ? 'يرجى تعبئة الاسم ورسالتك' : 'Please fill in your name and message');
+        return;
+      }
+      const waMsg = encodeURIComponent(`مرحباً ENG Sayed Tarek،\nاسمي: ${name}\nهاتف: ${phone}\n\n${msg}`);
+      window.open(`https://wa.me/201023838099?text=${waMsg}`, '_blank');
+    }
+
+    // FAQ category tabs
+    document.querySelectorAll('.faq-tab').forEach(btn => {
+      btn.addEventListener('click', () => setFaqCategory(btn.dataset.cat));
+    });
+
+    // ===== LOADING =====
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('loading').classList.add('hidden');
+        initTestimonialsSwiper();
+        // Trigger initial reveals
+        document.querySelectorAll('.reveal').forEach(el => {
+          if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('visible');
+        });
+        // Initial skill bars
+        document.querySelectorAll('.skill-fill').forEach(bar => {
+          if (bar.getBoundingClientRect().top < window.innerHeight) bar.style.width = bar.dataset.width + '%';
+        });
+        // Initial counters
+        document.querySelectorAll('.counter').forEach(el => {
+          if (!el.dataset.done && el.getBoundingClientRect().top < window.innerHeight) {
+            el.dataset.done = true; animateCounter(el);
+          }
+        });
+      }, 1600);
+      runTyping();
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+  </script>
+</body>
+
+</html>
